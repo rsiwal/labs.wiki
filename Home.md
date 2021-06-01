@@ -19,8 +19,10 @@ Please update /etc/hosts in local laptop to point to the nodes. The IP Address m
 10.91.73.178    node02
 ```
 Now the services can be accessed using the following URLs:
+```
 ArgoCD Server URL: https://control-plane:30443/ or https://node01:30443/ or https://node02:30443/
 HashiCorp Vault URL: http://node01:30082/ or http://node02:30082/ or http://control-plane:30082/
 KeyCloak URL: https://node01:30443/ or https://node02:30443/ or https://control-plane:30443/
+```
 ##
 NOTE: This Lab setup will modify your local ~/.kube/config to communicate with the lab's kubernetes cluster.
