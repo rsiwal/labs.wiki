@@ -1,5 +1,5 @@
 # Welcome to the labs wiki!
-This Lab Setup is purely for education purpose. It should NOT be used in any other environment.
+This Lab Setup is purely for education purpose. It has some secrets exposed in the code. It should NOT be used in any other environment.
 
 ## Setting up Kubernetes Cluster
 ```
